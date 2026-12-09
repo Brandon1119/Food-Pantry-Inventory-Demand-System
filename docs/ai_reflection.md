@@ -1,0 +1,9 @@
+# AI Integration Reflection
+
+[Student Name: Brandon Lee Cheng Yi]
+
+The AI was very helpful in developing the logic, which was quite complicated. In Template-2 Entry 11, I requested the AI to come up with a plan to satisfy requests and subtract quantities from the database. The AI designed a strong structuring approach for the "Confirm & Dispatch" button, which eliminates the need to write repetitive iterations to decrement the InventoryDAO and mark FamilyRequests as fulfilled. That saved a lot of time to check it one by one, that makes me to focus on the whole database integration was correct.
+
+The AI struggled when dealing with the Scala 3 indentation rules combined with ScalaFX event handlers, especially in Template-2 Entry #6, when I asked the AI to refine my code to use proper Scala 3 syntax , it frequently gave me invalid Scala 3 syntax for the ScalaFX or use back the standard JavaFX setOnAction methods, it makes me took a lot of manual trial and error to figure out how to correctly format onAction = handle: ... without breaking the compiler. Additionally, in Template-2 Entry #3, the AI provided an incorrect database mapping for a parameter, forcing me to manually rearrange and key in the data and fix the SQL insert method. 
+
+The AI was good at writing SQL queries and creating user interfaces, such as the sidebar in Template-2 Entry 4, but it can't creating a complete and proper software architecture. I chose to break up the code into the following packages: db, domain, and MainApp. I designed the generic trait BaseDAO[T <: Identifiable] myself, it's designed to fit the parametric polymorphism rule. Lastly, I replaced every instance of var and mutable.Map with functional foldLeft logic to ensure 100% immutability in all code. Hence, AI is a good assistant to write code, but the output needs to be checked carefully to ensure it is correct and follow the coding style.
